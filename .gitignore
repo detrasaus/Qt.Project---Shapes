@@ -1,0 +1,18 @@
+# Личные настройки Qt Creator 
+*.user
+*.user.*
+
+# Результаты сборки
+build*/
+debug/
+release/
+*.exe
+*.o
+*.obj
+moc_*.cpp
+ui_*.h
+Makefile*
+.qmake.stash
+
+
+*.db
